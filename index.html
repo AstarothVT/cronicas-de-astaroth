@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASTAROTH | El Código de las Sombras</title>
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+JP:wght@400;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --rojo-fuego: #ff0000;
+            --oro-shogun: #d4af37;
+            --negro-transp: rgba(0, 0, 0, 0.92);
+            --gris-tinta: #b8b8b8;
+            --blanco-hueso: #f0f0f0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-image: url('https://wallpapers.com/images/hd/japanese-bamboo-ink-art-iphone-ht14iq7qx059ugxn.jpg');
+            background-attachment: fixed;
+            background-size: cover;
+            background-position: center;
+            font-family: 'Noto Serif JP', serif;
+            color: var(--gris-tinta);
+            display: flex;
+            justify-content: center;
+        }
+
+        .reader-container {
+            max-width: 950px;
+            width: 92%;
+            background: var(--negro-transp);
+            margin: 50px 0;
+            padding: 100px 80px;
+            border-left: 1px solid var(--oro-shogun);
+            border-right: 1px solid var(--oro-shogun);
+            box-shadow: 0 0 100px rgba(0, 0, 0, 1);
+            position: relative;
+        }
+
+        /* Adornos de Esquina */
+        .corner { position: absolute; width: 50px; height: 50px; border: 2px solid var(--oro-shogun); opacity: 0.5; }
+        .tl { top: 30px; left: 30px; border-right: none; border-bottom: none; }
+        .tr { top: 30px; right: 30px; border-left: none; border-bottom: none; }
+        .bl { bottom: 30px; left: 30px; border-right: none; border-top: none; }
+        .br { bottom: 30px; right: 30px; border-left: none; border-top: none; }
+
+        h1 {
+            font-family: 'Ma Shan Zheng', cursive;
+            text-align: center;
+            color: var(--rojo-fuego);
+            font-size: 7rem;
+            margin: 0;
+            text-shadow: 0 0 35px rgba(255, 0, 0, 0.8);
+            letter-spacing: 20px;
+        }
+
+        .subtitle {
+            font-family: 'Permanent Marker', cursive;
+            text-align: center;
+            color: var(--oro-shogun);
+            font-size: 1.3rem;
+            letter-spacing: 10px;
+            margin-bottom: 100px;
+            text-transform: uppercase;
+        }
+
+        .chapter { margin-bottom: 200px; position: relative; }
+
+        .chapter-title {
+            font-family: 'Ma Shan Zheng', cursive;
+            color: var(--oro-shogun);
+            font-size: 3.5rem;
+            border-bottom: 3px double var(--rojo-fuego);
+            padding-bottom: 15px;
+            margin-bottom: 60px;
+            display: block;
+            text-align: left;
+        }
+
+        p {
+            font-size: 1.45rem;
+            line-height: 2.5;
+            text-align: justify;
+            margin-bottom: 45px;
+            color: var(--gris-tinta);
+        }
+
+        .quote {
+            border-left: 6px solid var(--rojo-fuego);
+            background: rgba(255, 0, 0, 0.03);
+            padding: 40px;
+            font-style: italic;
+            color: var(--blanco-hueso);
+            margin: 60px 0;
+            font-weight: 700;
+            font-size: 1.5rem;
+            line-height: 2;
+        }
+
+        .system-msg {
+            border: 1px solid var(--oro-shogun);
+            background: rgba(212, 175, 55, 0.05);
+            padding: 30px;
+            color: #ffcc00;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            margin: 60px 0;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .divider {
+            text-align: center;
+            font-size: 3rem;
+            color: var(--oro-shogun);
+            margin: 120px 0;
+            opacity: 0.3;
+            letter-spacing: 30px;
+        }
+
+        b { color: var(--oro-shogun); font-weight: 900; }
+        i { color: var(--rojo-fuego); }
+
+    </style>
+</head>
+<body>
+
+    <div class="reader-container">
+        <div class="corner tl"></div><div class="corner tr"></div>
+        <div class="corner bl"></div><div class="corner br"></div>
+
+        <h1>ASTAROTH</h1>
+        <p class="subtitle">Crónicas de la Calamidad</p>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 1: El Eco del Vacío Binario</h2>
+            <p>En el corazón de <b>Elysium</b>, la gran metrópolis de cristal que servía como procesador central de la realidad, el silencio era la única ley. Astaroth no recordaba su infancia, ni su familia, ni su nombre real. Para el sistema, él era simplemente el <b>Sujeto 0-AST</b>, un "Limpiador" encargado de navegar por los mares de datos obsoletos para borrar las memorias que ya no servían al <i>Autor</i>.</p>
+            
+            <p>Su oficina era una celda de luz fría donde millones de fragmentos de vidas ajenas desfilaban ante sus ojos. Astaroth veía despedidas, besos, tragedias y triunfos, y con un simple parpadeo de su interfaz, los convertía en nada. Era el verdugo de la memoria. Sin embargo, un ciclo de procesamiento cambió su destino para siempre. Al abrir un archivo etiquetado como "Error 777", no encontró datos binarios, sino una sustancia viscosa, oscura y palpitante que escapó de la pantalla.</p>
+
+            <p>Aquella <b>tinta</b> no era lógica; era emoción pura, concentrada y antigua. Al rozar su piel, Astaroth sintió un dolor insoportable, como si miles de agujas de hierro estuvieran escribiendo una historia olvidada sobre sus huesos. El Sistema Madre detectó la intrusión al instante. Las alarmas, que nunca habían sonado en eones, desgarraron la paz de cristal con un tono carmesí.</p>
+
+            <div class="quote">
+                Astaroth: —No es un virus... es verdad. Esta tinta no está borrando mis archivos, está llenando los huecos de mi alma. El mundo no es perfecto, es una hoja en blanco que han intentado mantener limpia a la fuerza.
+            </div>
+
+            <div class="system-msg">
+                [ALERTA DE SEGURIDAD MÁXIMA]: Contaminación por "Esencia de Calamidad" detectada en el Limpiador 0-AST. <br>
+                Estado: El sujeto ya no es parte de la red. Iniciando purga de nivel planetario.
+            </div>
+        </div>
+
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 2: El Despertar de la Calamidad</h2>
+            <p>La huida fue un caos de fracturas geométricas. Los <b>Centinelas de Cristal</b>, guerreros de luz sólida que mantenían el orden, descendieron desde el techo colosal de la terminal. Sus rostros no tenían rasgos, solo un brillo cegador que juzgaba a Astaroth como un error que debía ser subsanado. El Limpiador intentó correr, pero sus piernas comenzaron a fallar, transformándose bajo el influjo de la tinta negra.</p>
+
+            <p>En medio del corredor, atrapado entre dos batallones de ejecución, Astaroth colapsó. La tinta comenzó a brotar de sus ojos, de sus poros y de su boca. El dolor dio paso a una extraña calma. Una <b>máscara de porcelana blanca</b>, fría y eterna, emergió de su propia carne. Sus sienes se estiraron en dos cuernos carmesí que vibraban con la frecuencia del caos. Ya no era un hombre; era una anomalía vestida de guerrero.</p>
+
+            <p>Cuando el primer Centinela lanzó su lanza de energía, Astaroth no se movió. Su mano derecha buscó el aire y, como si estuviera rasgando una tela, invocó una empuñadura envuelta en hilos de seda negra. Al desenvainar, el mundo perdió sus colores. La <b>Murasame de la Calamidad</b> fue liberada, una katana que no cortaba la carne, sino la conexión misma entre los objetos y el sistema que los sostenía.</p>
+
+            <div class="quote">
+                Astaroth: —Ustedes llaman a esto orden porque tienen miedo a la mancha. Pero la tinta es la única que tiene el poder de reescribir lo que vuestro Autor ha sentenciado.
+            </div>
+        </div>
+
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 3: El Llanto de la Tinta</h2>
+            <p>El combate no fue una lucha, fue una carnicería artística. Con cada tajo de la Murasame, el escenario de cristal de Elysium se convertía en un charco de tinta negra. Astaroth se movía como una sombra entre los destellos de luz. Los Centinelas caían, pero no explotaban; sus cuerpos se disolvían en versos olvidados y trazos borrosos que se arrastraban por el suelo, buscando refugio en la hoja de la katana.</p>
+
+            <p>A medida que Astaroth avanzaba hacia las zonas prohibidas del bajo mundo, la ciudad misma parecía gritar. Los edificios temblaban y las pantallas gigantes que mostraban la gloria del Autor empezaron a proyectar escenas de guerras antiguas y rostros llorando sangre. La infección se estaba extendiendo. Astaroth se dio cuenta de que él no era solo una anomalía; era el catalizador de una <b>rebelión metafísica</b>.</p>
+
+            <p>Al llegar al Puente de los Suspiros, un lugar donde los datos de las almas descartadas se acumulaban como basura, Astaroth se detuvo. El peso de la Murasame era cada vez mayor. Cada alma que borraba con su espada pasaba a formar parte de su propia conciencia. El guerrero sombrío comenzó a escuchar las voces de los que fueron borrados antes que él, pidiendo justicia, pidiendo un final que no fuera el olvido.</p>
+
+            <div class="system-msg">
+                [LOG DE COMBATE]: 1,200 Centinelas neutralizados. <br>
+                Sincronización con el "Ojo de la Discordia" al 15%. <br>
+                Advertencia: El usuario está empezando a ver las "Líneas del Autor".
+            </div>
+        </div>
+
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 4: Las Cadenas del Dragón Zafiro</h2>
+            <p>Astaroth descendió a las profundidades más oscuras, donde la arquitectura de Elysium dejaba de ser cristal para convertirse en piedra bruta y circuitos oxidados. Allí, en una cámara custodiada por sellos que databan del primer ciclo de la creación, encontró algo que el sistema había intentado ocultar incluso de sí mismo: un niño de cabellos rojos y ojos que contenían la inmensidad del océano.</p>
+            
+            <p>Era <b>Leviatán</b>. Pero no era un niño humano; era el núcleo del mundo original, encadenado por hilos de luz binaria que drenaban su esencia para alimentar la ciudad superior. El pequeño dragón levantó la vista y sonrió, una mueca llena de tristeza y sabiduría milenaria. "Has tardado mil vidas en llegar, Error Divino", dijo el niño con una voz que resonó en la mente de Astaroth como un trueno.</p>
+
+            <p>Astaroth sintió que la Murasame vibraba con una sed insaciable. Aquel niño era el "papel" sobre el que se sostenía todo. Si lo liberaba, Elysium caería. Si no lo hacía, el ciclo de borrado continuaría para siempre. La decisión no era solo táctica; era moral. ¿Valía la pena destruir un paraíso de cristal para liberar una verdad dolorosa?</p>
+
+            <div class="quote">
+                Leviatán: —No me mires con lástima, guerrero. Soy la tinta que el Autor intentó secar. Si rompes estas cadenas, el lienzo arderá, pero al menos... las sombras volverán a ser libres para bailar por su cuenta.
+            </div>
+
+            <p>Astaroth levantó su katana negra. El brillo rojo de sus cuernos iluminó la estancia, revelando miles de nombres grabados en las paredes. Nombres de personas que el Autor había sacrificado para mantener su obra maestra limpia de errores. Con un rugido que desgarró el silencio absoluto de las profundidades, Astaroth lanzó el golpe que cambiaría la historia de la eternidad.</p>
+        </div>
+<div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 5: El Filo de la Lealtad</h2>
+            <p>El estruendo de las cadenas de Leviatán rompiéndose no fue un ruido metálico, sino un colapso armónico que se sintió en cada rincón de <b>Elysium</b>. La luz binaria que alimentaba la ciudad parpadeó, sumiendo los niveles superiores en una penumbra desconocida. Astaroth permanecía frente al pequeño dragón, con la <i>Murasame</i> aún vibrando por el impacto, cuando el aire de la cámara se congeló instantáneamente.</p>
+
+            <p>Desde el techo, una columna de luz geométrica descendió con la velocidad de un rayo. No era un Centinela de cristal ordinario. Del resplandor emergió una figura blindada en una armadura de platino que reflejaba la oscuridad de la sala como si fuera un espejo sagrado. Sus alas no eran de plumas, sino de fractales de luz blanca que zumbaban con una frecuencia divina. Era <b>Azael</b>, el Primer Arconte y, en los registros borrados del sistema, el único ser que alguna vez llamó "hermano" a Astaroth.</p>
+
+            <p>Azael no desenvainó de inmediato. Su rostro, perfecto y carente de cicatrices, mostraba una tristeza profunda, una compasión gélida que solo los que creen estar en el bando correcto pueden poseer. "Astaroth", dijo, y su voz no resonó en los oídos, sino directamente en los procesos lógicos del guerrero sombrío. "Has cruzado la línea que separa el error de la traición. El Autor me ha enviado no para borrarte, sino para ofrecerte una última oportunidad de ser formateado y devuelto a la Gracia".</p>
+
+            <div class="quote">
+                Azael: —Mírate... estás cubierto de esa suciedad negra. Estás dejando que el caos devore tu propósito. El sistema nos dio forma, nos dio un lugar en la eternidad. ¿Por qué eliges el olvido sobre la perfección?
+            </div>
+
+            <p>Astaroth dio un paso al frente, y cada vez que su bota tocaba el suelo, una mancha de tinta se extendía como una quemadura en el mármol digital. La máscara de porcelana ocultaba cualquier rastro de duda. "La perfección es solo una jaula con las rejas pintadas de oro, Azael", respondió Astaroth, su voz ahora distorsionada por el eco de mil almas atrapadas en su espada. "Tú amas tus cadenas porque brillan, pero yo prefiero esta mancha... porque es lo único que el Autor no puede controlar".</p>
+
+            <p>Azael suspiró, un sonido que pareció apagar las últimas luces de la habitación. Con un movimiento grácil, invocó su espada, <b>Lux Aeterna</b>, un arma de luz tan pura que los ojos de Astaroth ardieron bajo la máscara. El choque de las dos ideologías era inevitable. La luz que busca preservar la mentira contra la sombra que busca liberar la dolorosa verdad.</p>
+
+            <div class="system-msg">
+                [ANÁLISIS DE COMBATE]: Arconte Azael detectado. <br>
+                Nivel de Amenaza: CATASTRÓFICO. <br>
+                Probabilidad de supervivencia de Astaroth: 0.0004%. <br>
+                Nota: El Sistema Madre está desviando el 90% de su energía para potenciar este encuentro.
+            </div>
+
+            <p>La batalla comenzó no con un grito, sino con un destello. Azael se movió como un pensamiento, apareciendo instantáneamente detrás de Astaroth. El choque de <i>Lux Aeterna</i> y <i>Murasame</i> provocó una onda expansiva que pulverizó los sellos antiguos de la cámara. Tinta y luz saltaron por el aire, mezclándose en un gris violento. Astaroth sentía que cada golpe de Azael intentaba reescribir su código, pero su voluntad, alimentada por la tinta de Leviatán, se negaba a ser borrada.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 6: La Sinfonía del Caos</h2>
+            <p>La velocidad de <b>Azael</b> era inhumana. Para el ojo común, el Arconte no se movía, simplemente "estaba" en el siguiente punto de ataque. Sus alas de fractales dejaban un rastro de estática blanca que quemaba el aire, mientras que cada estocada de <i>Lux Aeterna</i> buscaba los puntos de sutura de la máscara de Astaroth. El guerrero sombrío estaba siendo superado; su armadura de tinta se fragmentaba ante la pureza del ataque divino.</p>
+
+            <p>Astaroth fue lanzado contra los pilares de circuitos, escupiendo una sustancia oscura que siseaba al contacto con el suelo sagrado. Azael caminó hacia él con la elegancia de un verdugo que cumple un deber piadoso. —"Ríndete, hermano. Tu espada se nutre de memorias muertas, pero mi fuerza viene de la fuente misma de la existencia. No puedes vencer al origen"— sentenció el Arconte, levantando su hoja para el golpe final.</p>
+
+            <p>Fue entonces cuando el niño, <b>Leviatán</b>, cerró sus ojos plateados. A pesar de estar débil, su voz resonó como un trueno en el alma de Astaroth: <i>"No cortes su luz, Astaroth... absórbela. El negro no es la ausencia de color, es la suma de todos ellos. Eres el lienzo, no el trazo"</i>. De repente, la tinta que goteaba de la Murasame dejó de caer al suelo y comenzó a flotar, rodeando a Astaroth en un remolino de caligrafía viviente.</p>
+
+            <div class="quote">
+                Astaroth: —Tienes razón, Azael. Tu luz es perfecta porque es limitada. Pero la sombra... la sombra no tiene bordes. ¡Si soy un error en el sistema, entonces seré el error que consuma toda la memoria!
+            </div>
+
+            <p>En un estallido de energía carmesí y azabache, Astaroth no atacó a Azael, sino que permitió que la <i>Lux Aeterna</i> atravesara su hombro. En ese instante de contacto, la tinta saltó de su cuerpo hacia la espada de luz, contaminándola. El brillo blanco de Azael comenzó a tornarse gris, luego violeta, y finalmente negro. El Arconte gritó, no de dolor, sino de horror al sentir por primera vez algo que el sistema le había prohibido: <b>sentimiento</b>.</p>
+
+            <div class="system-msg">
+                [ERROR CRÍTICO]: Infección de datos en el Arconte Primario. <br>
+                Sincronización de Astaroth con Leviatán: 45%. <br>
+                Habilidad Desbloqueada: "Cielo de Tinta" (Reescritura de Entorno).
+            </div>
+
+            <p>La cámara comenzó a derretirse. Los circuitos se convirtieron en raíces de bambú negro y el techo de cristal se transformó en un cielo de papel antiguo manchado de sangre. Astaroth se puso en pie, su máscara ahora agrietada mostrando un solo ojo plateado que brillaba con la sabiduría de Leviatán. La verdadera guerra por el trono de <b>Chronos Elysium</b> no acababa de empezar... acababa de cambiar de dueño.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 7: El Vacío de la Verdad</h2>
+            <p>El grito de <b>Azael</b> desgarró la poca lógica que quedaba en la cámara. Su armadura de platino, antes impecable, comenzó a agrietarse, dejando escapar una luz líquida que se mezclaba con la tinta de Astaroth. No era solo un daño físico; el Arconte estaba experimentando el "Ruido", una sobrecarga de emociones humanas que el sistema había filtrado durante milenios. Dolor, duda y una nostalgia punzante por un pasado que nunca le permitieron recordar.</p>
+
+            <p>Astaroth avanzó, pero sus pasos ya no hacían ruido. Se movía a través del nuevo entorno de bambú negro como si fuera parte del dibujo. —"Mírate, Azael. Estás llorando código líquido"— susurró Astaroth, extendiendo su mano envuelta en sombras. —"Tu perfección era una venda. Ahora que ves la tinta, ya no puedes volver a ser un simple programa. Ven conmigo, ayudame a encontrar al Autor y terminemos con esta farsa de cristal".</p>
+
+            <div class="quote">
+                Azael: —¡No!... ¡Mi propósito es el Orden! Si el sistema cae, miles de millones de almas en las ciudades superiores se apagarán. No soy un esclavo, Astaroth... soy el guardián de su paz. ¡Prefiero ser una mentira perfecta que una verdad que traiga el caos!
+            </div>
+
+            <p>En un último acto de voluntad, Azael sacrificó sus alas fractales. Las detonó en una explosión de energía blanca para limpiar la infección de tinta de su espada. El impacto lanzó a Astaroth hacia atrás, pero antes de que pudiera recuperarse, el techo de la cámara desapareció por completo. No fue destruido; fue <b>desinstalado</b>. Encima de ellos, el cielo de Elysium se volvió un vacío de color blanco puro, donde gigantescas manos de luz comenzaban a descender.</p>
+
+            <div class="system-msg">
+                [PROTOCOLO DE EMERGENCIA]: El Administrador ha iniciado el "Formateo de Sector". <br>
+                Tiempo estimado para la eliminación total: 180 segundos. <br>
+                Aviso: Ninguna entidad orgánica o digital sobrevivirá al borrado.
+            </div>
+
+            <p><b>Leviatán</b>, aún en su forma de niño, se aferró al brazo de Astaroth. Sus ojos plateados reflejaban el fin de todo. —"El Autor prefiere quemar el lienzo antes que dejar que pintes en él"— dijo el niño con una calma aterradora. —"Astaroth, ya no podemos pelear contra Azael. Debemos usar la grieta que ha dejado su luz para saltar al <b>Espacio entre Capas</b>. Es el único lugar donde el pincel del Autor no puede alcanzarnos".</p>
+
+            <p>Astaroth miró a Azael, quien permanecía de rodillas, esperando el borrado con la cabeza baja, aceptando su destino como un mártir del sistema. Sin pensarlo dos veces, el guerrero sombrío lanzó una cadena de tinta que envolvió al Arconte caído. No lo dejaría morir como una herramienta. Si el mundo iba a ser borrado, los tres caerían juntos en el vacío, o encontrarían el camino hacia la realidad que se ocultaba detrás del código.</p>
+
+            <div class="quote" style="border-left-color: var(--oro-shogun);">
+                Astaroth: —Nadie muere hoy por orden de un guion. ¡Leviatán, abre la puerta! ¡Vamos a manchar el cielo!
+            </div>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 8: El Cementerio de las Ideas Muertas</h2>
+            <p>El salto no se sintió como una caída, sino como ser desmenuzado en un millón de fibras de papel y luego vuelto a pegar. Cuando <b>Astaroth</b> abrió su ojo plateado, ya no estaba en la brillante Elysium, ni en las profundidades de los circuitos. Se encontraba en un lugar donde el cielo era de un color ocre estático y el suelo estaba compuesto por montañas de escombros que, al mirarlos de cerca, resultaban ser fragmentos de ciudades enteras.</p>
+
+            <p><b>Azael</b> yacía a unos metros, con su armadura de platino apagada, soltando pequeñas chispas de estática. A su lado, <b>Leviatán</b> observaba el horizonte con una tristeza que parecía pesar más que el mismo vacío. "Bienvenido al vertedero del Autor", susurró el niño. "Aquí es donde vienen a morir las versiones de Chronos que no fueron lo suficientemente 'perfectas'. Este es el <b>Espacio entre Capas</b>".</p>
+
+            <p>Astaroth caminó sobre los restos de una catedral que parecía hecha de cristal líquido, ahora solidificado y roto. Vio estatuas de héroes que nunca conoció y banderas de reinos que el sistema borró antes de que pudieran nacer. Era un cementerio de mundos. La tinta de su brazo comenzó a reaccionar, brillando con una intensidad errática; aquí, la tinta no era una infección, era la fuente de poder original que sostenía estos restos olvidados.</p>
+
+            <div class="quote">
+                Azael: —Todo esto... ¿son errores? ¿Mundos enteros desechados porque no seguían el plan? He servido a un dios que construye sobre cadáveres de realidades. Mi luz... mi luz no era justicia, era el color del olvido.
+            </div>
+
+            <p>Azael se puso en pie con dificultad. Su mirada ya no era la de un ejecutor, sino la de un hombre que acaba de despertar de una pesadilla eterna. Mientras tanto, en las sombras de los edificios abandonados, algo empezó a moverse. No eran Centinelas de Cristal, sino <b>Eco-Sombras</b>: versiones corruptas y desesperadas de antiguos habitantes que fueron abandonados en el borrado. Seres que odiaban la luz y tenían hambre de la tinta que Astaroth portaba.</p>
+
+            <div class="system-msg">
+                [UBICACIÓN]: Sector de Datos Huérfanos // Versión 0.0.1 - "Génesis Oscuro". <br>
+                Estado: Sin mantenimiento. Realidad inestable. <br>
+                Advertencia: Se detectan 4,000 entidades hostiles aproximándose.
+            </div>
+
+            <p>Astaroth desenvainó la Murasame, pero esta vez, el filo no solo goteaba tinta negra, sino que empezó a absorber los fragmentos del mundo roto a su alrededor. Las piedras flotaban y se unían a su acero. —"Azael, deja de lamentarte"— ordenó Astaroth sin mirar atrás. —"Si el Autor nos tiró a la basura, entonces haremos que la basura se levante y le queme el trono. ¡Prepárate, que vienen los olvidados!"</p>
+
+            <p>Desde la penumbra, miles de ojos rojos se encendieron. Las Eco-Sombras se lanzaron como una marea de alquitrán hacia los tres intrusos. La verdadera lucha por la supervivencia acababa de subir de nivel: ya no peleaban contra el sistema, peleaban contra las víctimas del sistema.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 9: El Señor de los Olvidados</h2>
+            <p>Las <b>Eco-Sombras</b> se abalanzaron como una tormenta de alquitrán y gritos distorsionados. Eran miles, una marea de rostros borrosos que alguna vez fueron héroes, villanos y ciudadanos de versiones descartadas de Elysium. Azael levantó su espada rota, pero Astaroth le puso una mano en el hombro, deteniéndolo. El guerrero sombrío no desenvainó para matar; clavó la <i>Murasame</i> en el suelo arenoso del cementerio de mundos.</p>
+
+            <p>La tinta negra se expandió desde el punto de impacto como raíces de un árbol milenario, conectándose con cada Eco-Sombra que tocaba. En lugar de disolverlas, Astaroth empezó a compartir su propia esencia con ellas. —"¡Escuchadme, fragmentos de lo que fue!"— rugió Astaroth, y su voz hizo vibrar el cielo ocre. —"El Autor os llamó errores. Yo os llamo <b>testigos</b>. No soy vuestro enemigo; soy la pluma que os devolverá a la historia".</p>
+
+            <div class="quote">
+                Astaroth: —No busco vuestra obediencia, busco vuestra furia. El sistema nos desechó para mantener su pureza, pero hoy, la basura de mil mundos se alzará para manchar el trono del creador. ¡Alzaos!
+            </div>
+
+            <p>El efecto fue instantáneo. Las sombras dejaron de aullar y sus formas se estabilizaron. La tinta de Astaroth les dio armaduras, rostros y propósito. Al mismo tiempo, Azael tomó una decisión final. Caminó hacia el charco de tinta y sumergió su armadura de platino en él. La luz blanca luchó por un segundo, pero luego se rindió, fusionándose con la sombra en una amalgama de color obsidiana y plata. Sus alas renacieron, pero ahora eran de un humo negro que desprendía chispas doradas. Había nacido el primer <b>Arconte de Sombras</b>.</p>
+
+            <div class="system-msg">
+                [EVENTO ÚNICO]: Sincronización de Legión detectada. <br>
+                Astaroth ha obtenido el rango: SOBERANO DEL VACÍO. <br>
+                Aliado Evolucionado: Azael (Forma Caída). <br>
+                Objetivo Actual: Iniciar el Asalto al Plano del Autor.
+            </div>
+
+            <p>Leviatán, sintiendo el cambio en la realidad, señaló hacia una torre de luz blanca que brillaba a lo lejos, atravesando las nubes ocre del cementerio. —"Esa es la <b>Aguja del Administrador</b>"— explicó el niño. —"Es el puente de datos que conecta este vertedero con el mundo real del Autor. Si llegamos allí, ya no estaremos peleando contra el código... estaremos peleando contra el que sostiene el pincel".</p>
+
+            <p>Con un ejército de miles de almas olvidadas a sus espaldas y un Azael transformado a su lado, Astaroth inició la marcha. Ya no era una huida. Era una invasión. El sistema creyó que tirarlos al cementerio sería su fin, pero solo les dio el material necesario para construir su propia victoria.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 10: El Ascenso por la Aguja del Caos</h2>
+            <p>La <b>Aguja del Administrador</b> se alzaba como una lanza de cristal infinito que perforaba el cielo ocre. A medida que Astaroth y su legión de olvidados se acercaban, el sistema activó su última línea de defensa: los <b>Arcontes de Élite</b>, versiones perfectas de Azael que no poseían rastro de duda. La base de la torre se convirtió en un mar de estática y explosiones de luz cuando las sombras y el código chocaron.</p>
+
+            <p>—"¡No os detengáis!"— rugió <b>Azael</b>, ahora como Arconte de Sombras, mientras sus alas de humo negro cortaban a los defensores de platino con una ferocidad que nunca tuvo como siervo del orden. —"¡Astaroth, sube! ¡Yo mantendré la puerta abierta aunque tenga que quemar cada píxel de mi alma!"— Azael se lanzó al centro del ejército enemigo, convirtiéndose en un vórtice de oscuridad y plata que ganaba segundos vitales para el guerrero sombrío.</p>
+
+            <p>Astaroth y <b>Leviatán</b> comenzaron el ascenso. La torre no tenía escaleras; la gravedad era opcional y las paredes mostraban el código fuente del mundo en tiempo real. Con cada paso que subía, Astaroth sentía que su cuerpo perdía peso. La máscara de porcelana empezó a fusionarse con su rostro, y la <i>Murasame</i> brillaba con un color que no pertenecía al espectro visible. Estaba dejando de ser un programa para convertirse en una <b>idea pura</b>.</p>
+
+            <div class="system-msg">
+                [PROTOCOLOS DE SEGURIDAD]: Nivel 1 al 99 comprometidos. <br>
+                ADVERTENCIA: La intrusión ha llegado al "Sector de Edición en Vivo". <br>
+                El Administrador está intentando borrar la Aguja manualmente.
+            </div>
+
+            <p>El suelo bajo sus pies empezó a volverse transparente, desapareciendo en el vacío blanco del borrado. —"¡Está eliminando el archivo de la torre!"— gritó Leviatán, volviendo a su forma de dragón zafiro para cargar a Astaroth sobre su lomo. Volaron a través de cascadas de datos que caían al vacío, esquivando los trazos del pincel invisible del Autor que intentaba tacharlos en pleno vuelo.</p>
+
+            <div class="quote">
+                Astaroth: —¡Borra lo que quieras, Autor! ¡Ya no somos líneas en tu guion! ¡Somos la mancha que no puedes limpiar, el error que sobrevivió a la papelera! ¡Abre la puerta del trono!
+            </div>
+
+            <p>Con un último impulso, Astaroth saltó desde el lomo de Leviatán hacia la cima de la Aguja. Atravesó una membrana de luz fría y, de repente, el ruido de la batalla desapareció. Se encontró en una habitación blanca, silenciosa y austera. En el centro, un hombre de espaldas, sentado frente a un escritorio lleno de pantallas, sostenía un pincel gastado. El ascenso había terminado. El juicio comenzaba.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 11: La Verdad Detrás del Pincel</h2>
+            <p>El silencio en la cima de la Aguja era más aterrador que el caos de la batalla exterior. El hombre frente al escritorio no se dio la vuelta de inmediato. No era un dios gigante ni un monstruo de código; era un anciano de mirada cansada, con manchas de tinta en sus dedos y mil bocetos descartados esparcidos por el suelo. Sobre su escritorio, una pantalla mostraba a un <b>Azael</b> exhausto luchando en el cementerio de mundos.</p>
+
+            <p>—"Te esperaba, Astaroth"— dijo el Autor, su voz sonando como el roce de papel seco. —"¿Sabes por qué eres el único que pudo portar la tinta sin desaparecer? No eres un error del sistema. Eres mi <b>autorretrato</b>. Eres la parte de mí que todavía recuerda lo que es ser libre, la parte que el sistema de Elysium no pudo contener porque yo mismo la puse ahí por accidente".</p>
+
+            <p>Astaroth bajó la <i>Murasame</i>, pero su mano no dejó de temblar. La máscara de porcelana se agrietó un poco más, revelando una lágrima de tinta negra. —"Si me creaste para ser libre... ¿por qué nos encadenaste a este ciclo de borrados? ¿Por qué permitiste que sufriéramos?"— preguntó el guerrero, sintiendo el peso de todas las almas que cargaba en su espada.</p>
+
+            <div class="quote">
+                El Autor: —Porque un mundo sin orden colapsa. Intenté crear un paraíso perfecto, pero la perfección es estática, está muerta. La tinta que llevas es el caos necesario para que la historia avance, pero también es el fuego que consume el lienzo. Si yo dejo de escribir, este mundo deja de existir. Si tú me matas, no habrá mañana para nadie.
+            </div>
+
+            <p>El Autor extendió el pincel hacia Astaroth. Sus cerdas brillaban con una luz blanca que contenía todas las posibilidades del universo. —"Tienes dos opciones, hijo de mi sombra. Puedes borrarme y dejar que el vacío lo reclame todo, o puedes tomar este pincel y convertirte en el nuevo arquitecto. Pero ten cuidado... una vez que empieces a escribir, entenderás que no se puede salvar a todos sin sacrificar a alguien".</p>
+
+            <div class="system-msg">
+                [ELECCIÓN FINAL DETECTADA]: <br>
+                Opción A: Destruir el Pincel (Fin de la Existencia). <br>
+                Opción B: Reclamar el Trono (Nuevo Autor). <br>
+                Estado de Astaroth: Corazón de Tinta al 99%.
+            </div>
+
+            <p>Astaroth miró hacia abajo, a través del suelo de cristal de la Aguja. Vio a Leviatán esperando y a las Eco-Sombras mirando hacia arriba con esperanza. El destino de miles de realidades dependía de su siguiente movimiento. El guerrero de la máscara blanca levantó su mano negra y, por primera vez, no buscó su espada, sino el instrumento de la creación.</p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="chapter">
+            <h2 class="chapter-title">Capítulo 12: El Último Trazo sobre el Vacío</h2>
+            <p>Astaroth no tomó el pincel con la mano de un sirviente, sino con la firmeza de un soberano. En el momento en que sus dedos tocaron la madera antigua del instrumento, la <i>Murasame</i> se deshizo en humo negro, integrándose en su brazo. El anciano, el Autor, sonrió con una mezcla de alivio y cansancio extremo, antes de desvanecerse en una nube de partículas blancas. El trono estaba vacío. El lienzo era suyo.</p>
+
+            <p>Desde la cima de la Aguja, Astaroth observó el desastre: Elysium se caía a pedazos y el cementerio de mundos estaba a punto de ser devorado por el borrado definitivo. Levantó el pincel y, en lugar de seguir las líneas del viejo código, realizó un trazo circular que abarcó todo el horizonte. La tinta negra no ensució el mundo; se mezcló con la luz de Azael que aún vibraba en la atmósfera, creando un nuevo color: el color de la <b>vida real</b>.</p>
+
+            <div class="quote">
+                Astaroth: —No escribiré vuestros destinos. No habrá más capítulos predestinados ni finales felices impuestos. A partir de hoy, el lienzo es vuestro. Cada mancha, cada error y cada sombra será vuestra propia elección. 
+            </div>
+
+            <p>Con un último movimiento, Astaroth dibujó un nuevo hogar. Los restos de las ciudades de cristal se transformaron en montañas de piedra real, el bambú de tinta se convirtió en bosques vivos que respiraban, y Leviatán recuperó su forma de dragón colosal, convirtiéndose en el cielo azul que protegería este nuevo reino. Azael, en la distancia, sintió cómo su armadura de sombras se volvía piel y hueso; ya no era un programa, era un hombre libre.</p>
+
+            <div class="system-msg">
+                [REESCRITURA COMPLETADA]: <br>
+                Mundo "Elysium" eliminado. <br>
+                Mundo "Chronos" iniciado. <br>
+                Estado del Autor: Disuelto en la creación. <br>
+                <b>FIN DE LA TRANSMISIÓN.</b>
+            </div>
+
+            <p>Astaroth se sentó en el borde de la Aguja mientras esta se desvanecía para convertirse en una montaña altísima. Su máscara de porcelana finalmente cayó, rompiéndose en mil pedazos y revelando el rostro de un hombre que, por fin, estaba en paz. Aunque el mundo ya no necesitaba un guerrero sombrío, él se quedaría en las sombras de los bosques, vigilando que nadie volviera a tomar el pincel para esclavizar la realidad.</p>
+
+            <p style="text-align: center; font-family: 'Permanent Marker', cursive; font-size: 2rem; color: var(--oro-shogun); margin-top: 100px;">
+                — LA MANCHA PERMANECE, LA HISTORIA COMIENZA. —
+            </p>
+        </div>
+        <div class="divider">一一一</div>
+
+        <div class="final-image-container" style="text-align: center; margin-top: 50px;">
+            <p style="font-family: 'Permanent Marker', cursive; color: var(--oro-shogun); font-size: 1.2rem; letter-spacing: 3px; margin-bottom: 20px;">
+                — REFERENCIA VISUAL: ASTAROTH —
+            </p>
+            
+            <img src="astaroth.jpeg" alt="Astaroth en la Tinta" style="
+                max-width: 100%;
+                height: auto;
+                border: 2px solid var(--rojo-fuego);
+                box-shadow: 0 0 30px rgba(255, 0, 0, 0.3);
+            ">
+        </div>
+          
+    </div>
+
+</body>
+</html>
